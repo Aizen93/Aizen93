@@ -1,11 +1,7 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/profile-banner-compact.svg">
-  <img src="assets/profile-banner.svg" width="980" alt="Oussama Aouessar · Software Engineer &amp; Architect · Paris, France">
+  <source media="(max-width: 600px)" srcset="assets/profile-intro-mobile.svg">
+  <img src="assets/profile-intro.svg" width="980" alt="Oussama Aouessar · Software Engineer &amp; Architect · Paris, France. I’m a software engineer and architect based in Paris. I design Spring Boot APIs, build web applications with Angular and React, and work on identity and access management. I take projects from architecture through deployment and build Voxium, a privacy-first platform for real-time voice, video, and messaging.">
 </picture>
-
-## About me
-
-I’m a software engineer and architect based in Paris. I design Spring Boot APIs, build web applications with Angular and React, and work on identity and access management. I take projects from architecture through deployment and build Voxium, a privacy-first platform for real-time voice, video, and messaging.
 
 [Explore projects ↓](#in-production) · [Browse my repositories ↗](https://github.com/Aizen93?tab=repositories)
 
