@@ -1,57 +1,45 @@
-![Oussama Aouessar · Software Engineer & Architect · Paris, France](assets/profile-banner.svg)
-
-I’m a Java-first engineer based in Paris. I design Spring Boot APIs and build web apps with Angular and React, taking them from architecture to production. I also build Voxium, a privacy-first platform for voice, video, and chat.
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/profile-banner-compact.svg">
+  <img src="assets/profile-banner.svg" width="980" alt="Oussama Aouessar · Software Engineer &amp; Architect · Paris, France. I’m a Java-first engineer based in Paris. I design Spring Boot APIs and build web apps with Angular and React, taking them from architecture to production. I also build Voxium, a privacy-first platform for voice, video, and chat.">
+</picture>
 
 [Explore projects ↓](#in-production) · [Browse my repositories ↗](https://github.com/Aizen93?tab=repositories)
 
 ## In production
 
-### Voxium
-
-Privacy-first voice, video, and messaging. Self-hostable, with end-to-end encrypted direct messages.
-
-`React` `TypeScript` `Node.js` `WebRTC` `Tauri`
-
-[Open Voxium ↗](https://voxium.app) · [Source code ↗](https://github.com/Aizen93/voxium)
-
-### Les Bons Amis Group’
-
-Public website for a Paris nonprofit that helps people in vulnerable situations find support.
-
-[Visit website ↗](https://lesbonsamisgroup.com)
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://voxium.app"><img src="assets/project-voxium.svg" width="470" alt="Voxium: Privacy-first voice, video, and messaging. Self-hostable, with end-to-end encrypted direct messages. Stack: React, TypeScript, Node.js, WebRTC, Tauri."></a>
+<br><a href="https://voxium.app">Open Voxium ↗</a> · <a href="https://github.com/Aizen93/voxium">Source code ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://lesbonsamisgroup.com"><img src="assets/project-les-bons-amis.svg" width="470" alt="Les Bons Amis Group’: Public website for a Paris nonprofit that helps people in vulnerable situations find support."></a>
+<br><a href="https://lesbonsamisgroup.com">Visit website ↗</a>
+</td>
+</tr>
+</table>
 
 ## My engineering stack
 
-**Backend**
-
-![Java](https://img.shields.io/badge/Java-E77B0C?style=for-the-badge&logo=openjdk&logoColor=132332)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-42862F?style=for-the-badge&logo=springboot&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-BF1646?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-327B3C?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate / JPA](https://img.shields.io/badge/Hibernate%20%2F%20JPA-77663B?style=for-the-badge&logo=hibernate&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-327448?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Web & desktop**
-
-![Angular](https://img.shields.io/badge/Angular-C11144?style=for-the-badge&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-126BA9?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=102633)
-![Tauri](https://img.shields.io/badge/Tauri-FFC43D?style=for-the-badge&logo=tauri&logoColor=102633)
-
-**Data & real time**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-315F8A?style=for-the-badge&logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-226C50?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-B82F3B?style=for-the-badge&logo=redis&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-414C61?style=for-the-badge&logo=socketdotio&logoColor=white)
-![WebRTC](https://img.shields.io/badge/WebRTC-524780?style=for-the-badge&logo=webrtc&logoColor=white)
-
-**Delivery & tests**
-
-![Docker](https://img.shields.io/badge/Docker-166BB3?style=for-the-badge&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-A72D3D?style=for-the-badge&logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-414BB2?style=for-the-badge&logo=githubactions&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-36743D?style=for-the-badge&logo=playwright&logoColor=white)
+<table width="100%">
+<tr>
+<th scope="row" align="left">Backend</th>
+<td><img alt="Java" src="https://img.shields.io/badge/Java-E77B0C?style=for-the-badge&amp;logo=openjdk&amp;logoColor=132332" height="21"> <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-42862F?style=for-the-badge&amp;logo=springboot&amp;logoColor=white" height="21"> <img alt="Maven" src="https://img.shields.io/badge/Maven-BF1646?style=for-the-badge&amp;logo=apachemaven&amp;logoColor=white" height="21"> <img alt="Spring Security" src="https://img.shields.io/badge/Spring%20Security-327B3C?style=for-the-badge&amp;logo=springsecurity&amp;logoColor=white" height="21"> <img alt="Hibernate / JPA" src="https://img.shields.io/badge/Hibernate%20%2F%20JPA-77663B?style=for-the-badge&amp;logo=hibernate&amp;logoColor=white" height="21"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-327448?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" height="21"></td>
+</tr>
+<tr>
+<th scope="row" align="left">Web &amp; desktop</th>
+<td><img alt="Angular" src="https://img.shields.io/badge/Angular-C11144?style=for-the-badge&amp;logo=angular&amp;logoColor=white" height="21"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-126BA9?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" height="21"> <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=102633" height="21"> <img alt="Tauri" src="https://img.shields.io/badge/Tauri-FFC43D?style=for-the-badge&amp;logo=tauri&amp;logoColor=102633" height="21"></td>
+</tr>
+<tr>
+<th scope="row" align="left">Data &amp; real time</th>
+<td><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-315F8A?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" height="21"> <img alt="PostGIS" src="https://img.shields.io/badge/PostGIS-226C50?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" height="21"> <img alt="Redis" src="https://img.shields.io/badge/Redis-B82F3B?style=for-the-badge&amp;logo=redis&amp;logoColor=white" height="21"> <img alt="Socket.IO" src="https://img.shields.io/badge/Socket.IO-414C61?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white" height="21"> <img alt="WebRTC" src="https://img.shields.io/badge/WebRTC-524780?style=for-the-badge&amp;logo=webrtc&amp;logoColor=white" height="21"></td>
+</tr>
+<tr>
+<th scope="row" align="left">Delivery &amp; tests</th>
+<td><img alt="Docker" src="https://img.shields.io/badge/Docker-166BB3?style=for-the-badge&amp;logo=docker&amp;logoColor=white" height="21"> <img alt="Jenkins" src="https://img.shields.io/badge/Jenkins-A72D3D?style=for-the-badge&amp;logo=jenkins&amp;logoColor=white" height="21"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-414BB2?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" height="21"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-36743D?style=for-the-badge&amp;logo=playwright&amp;logoColor=white" height="21"></td>
+</tr>
+</table>
 
 <details>
 <summary><strong>Architecture, security &amp; 3D experiments</strong></summary>
