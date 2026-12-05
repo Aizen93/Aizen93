@@ -1,7 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-banner-compact.svg">
-  <img src="assets/profile-banner.svg" width="980" alt="Oussama Aouessar · Software Engineer &amp; Architect · Paris, France. I’m a Java-first engineer based in Paris. I design Spring Boot APIs and build web apps with Angular and React, taking them from architecture to production. I also build Voxium, a privacy-first platform for voice, video, and chat.">
+  <img src="assets/profile-banner.svg" width="980" alt="Oussama Aouessar · Software Engineer &amp; Architect · Paris, France">
 </picture>
+
+## About me
+
+I’m a software engineer and architect based in Paris. I design Spring Boot APIs, build web applications with Angular and React, and work on identity and access management. I take projects from architecture through deployment and build Voxium, a privacy-first platform for real-time voice, video, and messaging.
 
 [Explore projects ↓](#in-production) · [Browse my repositories ↗](https://github.com/Aizen93?tab=repositories)
 
@@ -41,14 +45,11 @@
 </tr>
 </table>
 
-<details>
-<summary><strong>Architecture, security &amp; 3D experiments</strong></summary>
+### Architecture, security & 3D experiments
 
 - **Architecture:** hexagonal architecture, domain-driven design, and real-time systems.
-- **Security:** OAuth 2.0, OpenID Connect, Keycloak, and role-based authorization.
+- **Security & IAM:** Identity and access management with Ping Identity OpenIDM and Keycloak; OAuth 2.0, OpenID Connect (OIDC), and role-based authorization.
 - **3D:** Java and LWJGL voxel-engine experiments, including terrain generation and level of detail.
-
-</details>
 
 ## GitHub activity
 
