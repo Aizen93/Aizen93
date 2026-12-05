@@ -51,8 +51,14 @@
 - **Security & IAM:** Identity and access management with Ping Identity OpenIDM and Keycloak; OAuth 2.0, OpenID Connect (OIDC), and role-based authorization.
 - **3D:** Game prototyping in Unreal Engine 5, 3D modeling with Blender, and Java/LWJGL voxel-engine experiments with terrain generation and level of detail.
 
-## GitHub activity
+## GitHub stats
 
-[![GitHub activity snapshot: 1,116 contributions in the last year and 26 public repositories before publishing this README](assets/github-activity.svg)](https://github.com/Aizen93#js-contribution-activity)
+<!-- PROFILE_STATS:START -->
 
-[View the live contribution calendar and recent activity ↗](https://github.com/Aizen93#js-contribution-activity)
+| Public repos | My commits | Lines of code |
+| :---: | :---: | :---: |
+| … | … | … |
+
+<!-- PROFILE_STATS:END -->
+
+<sub>Updated daily by GitHub Actions. Counts public repos I own, excluding forks. Commits are those GitHub attributes to me in their default-branch history. Lines of code are the current source lines in those repos, excluding blanks, comments, and common generated or vendored files.</sub>
