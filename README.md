@@ -57,7 +57,7 @@
 
 | Public repos | My commits | Lines of code |
 | :---: | :---: | :---: |
-| **22** | **742** | **422,077** |
+| **22** | **742** | **418,352** |
 
 <!-- PROFILE_STATS:END -->
 
